@@ -1,6 +1,6 @@
 # QA AI Workspace: Case Study
 
-A local web app I built for my own QA work. It takes a ticket from requirement analysis to approved test cases, and helps find bugs in code changes.
+A local web app I built for QA work, now in use at my workplace. It takes a ticket from requirement analysis to approved test cases, and helps find bugs in code changes.
 
 It contains workplace rules and integrations, so this repository describes the work without code, screenshots, or company data.
 
@@ -10,7 +10,7 @@ Most AI chat tools forget the project between tickets and happily invent details
 
 ## Result
 
-In its first two weeks of use it published more than 100 approved test cases to Testmo. Each one was read back after upload to confirm it was saved correctly.
+The workspace is in use at my workplace. In its first two weeks it published more than 100 approved test cases to Testmo. Each one was read back after upload to confirm it was saved correctly.
 
 ## How it works
 
